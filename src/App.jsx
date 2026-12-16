@@ -38,6 +38,7 @@ export default function App() {
 
   // Add your WhatsApp number with country code, digits only.
   const businessNumber = '918224853113';
+  const instagramUrl = 'https://www.instagram.com/findyourself.fy?jplx=MTE4NjBxcTJqdmlrZQ==';
 
   const message = encodeURIComponent(
     "Hello FIND YOURSELF, I'd love to know more about your jewellery collection."
@@ -329,9 +330,14 @@ export default function App() {
         </p>
 
         <div className="footer-right">
-          <a href="#contact" aria-label="Instagram">
-            <Instagram size={17} />
-          </a>
+          <a
+  href={instagramUrl}
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Visit FIND YOURSELF on Instagram"
+>
+  <Instagram size={17} />
+</a>
 
           <span>
             © {new Date().getFullYear()} FIND YOURSELF
