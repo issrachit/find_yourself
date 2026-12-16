@@ -136,7 +136,7 @@ export default function App() {
 
             <div className="logo-wrap">
               <img
-                src="/assets/find-yourself-logo.png"
+                src={`${import.meta.env.BASE_URL}assets/find-yourself-logo.png`}
                 alt="FIND YOURSELF — women of every generation"
               />
             </div>
@@ -257,7 +257,7 @@ export default function App() {
 
           <div className="philosophy-mark">
             <img
-              src="/assets/find-yourself-logo.png"
+              src={`${import.meta.env.BASE_URL}assets/find-yourself-logo.png`}
               alt="FIND YOURSELF logo"
             />
           </div>
